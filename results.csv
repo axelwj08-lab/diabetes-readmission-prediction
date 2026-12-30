@@ -1,0 +1,11 @@
+model,set,accuracy,precision,recall,f1,auc
+Logistic Regression,train,0.627,0.133,0.573,0.216,0.647
+Logistic Regression,test,0.619,0.125,0.542,0.203,0.621
+Decision Tree,train,0.861,0.173,0.145,0.157,0.595
+Decision Tree,test,0.863,0.177,0.144,0.159,0.59
+Random Forest,train,0.817,0.179,0.289,0.221,0.656
+Random Forest,test,0.806,0.151,0.251,0.189,0.617
+SVM,train,0.625,0.133,0.574,0.216,0.645
+SVM,test,0.617,0.124,0.541,0.202,0.62
+XGBoost,train,0.91,0.6,0.001,0.001,0.608
+XGBoost,test,0.91,1.0,0.002,0.003,0.601
